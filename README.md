@@ -1,3 +1,4 @@
+<img width="1366" height="768" alt="Screenshot (1163)" src="https://github.com/user-attachments/assets/ef2c1f1b-ce5f-4e76-a56b-de338d3acee2" />
 # vuejs-axios
 
 This template should help get you started developing with Vue 3 in Vite.
